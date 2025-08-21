@@ -16,4 +16,4 @@ def cadastrar():
 @app.route("/")
 def listar():
     alunos = Aluno.query.all()
-    render_template("lista.html", render_template)
+    return render_template("lista.html", alunos=alunos)
